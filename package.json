@@ -1,0 +1,26 @@
+{
+  "name": "contentful-migrations-framework",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "migrate": "node scripts/run-migrations.js",
+    "migrate:dev": "node scripts/run-migrations.js --env dev",
+    "migrate:qa": "node scripts/run-migrations.js --env qa",
+    "migrate:prod": "node scripts/run-migrations.js --env prod",
+    "migrate:dry": "node scripts/run-migrations.js --dry",
+    "test:migrations": "node scripts/test-migrations.js",
+    "promote:dev:master": "node scripts/promote-env.js --from dev --to master",
+    "promote:alias": "node scripts/promote-with-alias.js",
+    "promote:alias:new": "node scripts/promote-with-alias.js --new",
+    "promote:alias:dry": "node scripts/promote-with-alias.js --dry",
+    "alias:rollback": "node scripts/promote-with-alias.js",
+    "env:clone": "node scripts/clone-environment.js",
+    "env:list": "node scripts/clone-environment.js --list"
+  },
+  "dependencies": {
+    "contentful-management": "^11.45.0",
+    "contentful-migration": "^4.22.0",
+    "dotenv": "^16.4.5",
+    "minimist": "^1.2.8"
+  }
+}
