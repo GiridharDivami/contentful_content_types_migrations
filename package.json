@@ -15,7 +15,8 @@
     "promote:alias:dry": "node scripts/promote-with-alias.js --dry",
     "alias:rollback": "node scripts/promote-with-alias.js",
     "env:clone": "node scripts/clone-environment.js",
-    "env:list": "node scripts/clone-environment.js --list"
+    "env:list": "node scripts/clone-environment.js --list",
+    "sync": "node scripts/sync-dev-to-master.js"
   },
   "dependencies": {
     "contentful-management": "^11.45.0",
